@@ -62,4 +62,18 @@ Ansible ensures **idempotency**:
 
 ---
 
+## Installation
+
+```bash
+# create virtual environment
+python -m venv .env
+
+# activate virtual environment
+source .env/bin/activate
+
+# install ansible
+pip install ansible
+```
+
+---
 

@@ -1,0 +1,121 @@
+# ───────────────────────────────────────────────
+#        Ansible Project .gitignore
+# ───────────────────────────────────────────────
+
+# Temporary / runtime files
+*.retry
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Sensitive / secret files (very important!)
+*.vault_password
+vault_password.txt
+vault_pass*
+passwords.yml
+secrets.yml
+*secret*.yml
+*passwd*.yml
+*.key
+*.pem
+*.key.pub
+id_*.pub
+id_*
+*.enc
+*.gpg
+*.asc
+.vault_pass*
+
+# Personal / local config
+ansible.cfg
+ansible-local.cfg
+ansible-local-*.cfg
+host_vars/localhost.yml
+host_vars/127.0.0.1.yml
+host_vars/local
+inventory/local*
+inventory/dev
+inventory/staging_local
+my-inventory/
+my_inventory/
+hosts.local
+hosts-dev
+hosts-*
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Molecule testing artifacts
+molecule/*/molecule.yml.bak
+molecule/*/.molecule/
+molecule/*/playbook.yml.bak
+.molecule/
+roles/*/molecule/default/*.retry
+
+# Collections & roles installed locally (usually should be in requirements.yml)
+collections/
+roles/my-company.*
+roles/*-local/
+roles/*-dev/
+roles/*/files/*.bak
+roles/*/templates/*.j2.bak
+
+# Logs & debugging
+*.log
+debug.log
+ansible.log
+*.dump
+facts.d/
+
+# Vagrant / test environments
+Vagrantfile
+.vagrant/
+boxes/
+ packer_cache/
+
+# Python virtual environments (very common in Ansible projects)
+venv/
+.venv/
+.env
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# macOS / Windows junk
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+
+# Common backup extensions
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+
+# Keep these (usually!)
+!/.gitignore
+!/.gitattributes
+!/requirements.txt
+!/requirements.yml
+!/collections/requirements.yml
+!/playbooks/
+!/roles/
+!/group_vars/
+!/host_vars/
+!/inventories/
