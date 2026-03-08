@@ -1,0 +1,4 @@
+- name: Update all packages on Amazon Linux
+  yum:
+    name: "*"
+    state: latest

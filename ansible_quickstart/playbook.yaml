@@ -1,0 +1,7 @@
+---
+- name: Update all packages on web servers
+  hosts: webservers    # target host
+  become: yes          # use sudo
+  gather_facts: yes    # dect os type
+  roles:
+    - update_packages  # include the role
